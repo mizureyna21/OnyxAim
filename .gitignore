@@ -1,0 +1,16 @@
+# Build output
+out/
+dist/
+vendor/
+bin/
+obj/
+
+# Local app data
+Profiles/
+onyxaim.json
+*.log
+*.user
+
+# OS
+Thumbs.db
+desktop.ini
