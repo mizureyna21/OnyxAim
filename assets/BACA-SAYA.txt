@@ -1,0 +1,19 @@
+ONYXAIM v1.0.0 - OPEN SOURCE
+============================
+
+OnyxAim adalah macro presisi untuk game. Gratis dan open source:
+tidak ada license key, tidak ada aktivasi, dan tidak ada Hardware ID.
+
+CARA MENJALANKAN
+1. Ekstrak seluruh folder ini ke lokasi permanen (jangan dijalankan langsung dari dalam ZIP).
+2. Klik dua kali OnyxAim.exe. Setujui permintaan Administrator (UAC) bila muncul.
+3. Aplikasi langsung terbuka. Tidak ada key yang perlu dimasukkan.
+
+TENTANG
+- Kode sumber: https://github.com/mizureyna21/OnyxAim
+- Lisensi kode sumber: MIT (lihat LICENSE di repositori).
+- Semua fitur macro tersedia penuh dan gratis.
+
+JIKA ADA MASALAH
+- Buka halaman Info di aplikasi untuk panduan hotkey dan informasi versi.
+- Laporkan masalah lewat menu Issues di repositori GitHub.
